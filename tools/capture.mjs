@@ -64,9 +64,3 @@ export function runCaptureSync (command, args, options = {}) {
     stderr: io.stderr,
   }
 }
-
-/** True when this environment can spawn a child at all (with file-descriptor stdio). */
-export function canSpawn () {
-  const r = runCaptureSync(process.execPath, ['-e', 'console.log("ok")'])
-  return r.status === 0 && r.stdout.includes('ok')
-}
