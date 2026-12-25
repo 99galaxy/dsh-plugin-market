@@ -96,8 +96,6 @@ window.__ModuleLoader__.load({
       return Math.floor(h / 24) + ' 天前'
     }
 
-    const textOf = (v) => (v === null || v === undefined ? '' : typeof v === 'string' ? v : String(v))
-
     async function getList (query) {
       const params = new URLSearchParams({
         category: query.category,
